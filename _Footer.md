@@ -1,0 +1,1 @@
+![](https://github.com/MATF-RG19/RG96-get-through/blob/master/snimakEkrana/nedelja_4.png)
